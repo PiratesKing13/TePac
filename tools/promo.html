@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Promo art</title>
+    <style>
+      body {
+        margin: 0;
+        background: #070816;
+        color: #e8f1ff;
+        font-family: ui-monospace, Consolas, monospace;
+      }
+      canvas {
+        display: block;
+      }
+      /* Gallery view (no ?view=): both images with download buttons. */
+      .gallery {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 32px;
+        padding: 24px;
+      }
+      .gallery figure {
+        margin: 0;
+      }
+      .gallery figcaption {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+        margin-top: 10px;
+        font-size: 13px;
+        color: #8a94b8;
+      }
+      .gallery a {
+        color: #04110b;
+        background: #5dfdb0;
+        padding: 6px 12px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 700;
+      }
+      .round {
+        border-radius: 50%;
+      }
+    </style>
+  </head>
+  <body>
+    <!--
+      Open /tools/promo.html while `npm run dev` runs.
+      ?view=cover or ?view=avatar shows one image alone at its exact size (used for screenshots).
+    -->
+    <script type="module" src="./promo.ts"></script>
+  </body>
+</html>
