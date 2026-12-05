@@ -15,6 +15,9 @@ four **glitches**, and grab a power core to make them vulnerable for a few secon
 Enemies alternate between *scatter* (each heads for its own corner) and *chase*, and turn around
 whenever the mode switches. They slow down in the side tunnels, so tunnels are a good escape route.
 
+**Next steps:** see [ROADMAP.md](ROADMAP.md). **Working with an AI assistant:** have it read
+[AGENTS.md](AGENTS.md) first.
+
 ## Run it
 
 Requires Node.js 20 or newer.
